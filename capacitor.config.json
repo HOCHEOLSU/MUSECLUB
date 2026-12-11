@@ -1,0 +1,11 @@
+{
+  "appId": "com.museclub.exchange",
+  "appName": "MUSECLUB",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "allowMixedContent": true
+  }
+}
